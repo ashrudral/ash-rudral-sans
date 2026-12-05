@@ -1,0 +1,6 @@
+Copyright (c) 2025, Ash Rudral (https://www.ashrudral.com)
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+You are free to use, study, modify and redistribute it under the terms of the license.
+
+This license is available at: http://scripts.sil.org/OFL
