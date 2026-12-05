@@ -20,7 +20,7 @@ It covers the Google Fonts Latin Core character set in two weights, Regular (400
 
 ### Download
 
-Get the latest files from the [Releases](../../releases) page, or from the [official page](https://www.ashrudral.com).
+Get the latest files from the [Releases](https://github.com/ashrudral/ash-rudral-sans/releases/latest) page, or from the [official page](https://www.ashrudral.com).
 
 ### Usage on the web
 
